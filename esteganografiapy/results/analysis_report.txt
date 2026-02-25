@@ -1,0 +1,20 @@
+======================================================================
+REPORTE INTEGRAL DE ANÁLISIS DE ESTEGANOGRAFÍA
+Directorio analizado: /home/axel/esteganografiapy/hiddenencript
+Resultados en: /home/axel/esteganografiapy/results
+======================================================================
+
+ARCHIVO: encoded_image.png
+  - Metadatos: 1920x1080 | PNG | RGB
+  - Tamaño: 1271.90 KB | Entropía LSB: 0.9830
+  [!] ESTADO: ALTAMENTE SOSPECHOSO
+  [+] IMAGEN EXTRAÍDA: image_encoded_image.png
+------------------------------------------------------------
+ARCHIVO: encoded_text.png
+  - Metadatos: 1504x688 | PNG | RGB
+  - Tamaño: 1195.35 KB | Entropía LSB: 1.0000
+  [!] ESTADO: ALTAMENTE SOSPECHOSO
+  [+] TEXTO ENCONTRADO: ESTE ES UN MENSAJE SECRETO
+      -> Guardado en: text_encoded_text.txt
+  [+] IMAGEN EXTRAÍDA: image_encoded_text.png
+------------------------------------------------------------
